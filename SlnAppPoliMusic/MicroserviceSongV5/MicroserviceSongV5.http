@@ -1,0 +1,6 @@
+@MicroserviceSongV5_HostAddress = http://localhost:5262
+
+GET {{MicroserviceSongV5_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
